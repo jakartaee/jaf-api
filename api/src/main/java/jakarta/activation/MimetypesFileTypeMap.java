@@ -1,4 +1,5 @@
 /*
+ * Copyright (c) 2026 Contributors to the Eclipse Foundation.
  * Copyright (c) 1997, 2025 Oracle and/or its affiliates. All rights reserved.
  *
  * This program and the accompanying materials are made available under the
@@ -247,8 +248,6 @@ public class MimetypesFileTypeMap extends FileTypeMap {
                     }
                 }
             }
-                // Even if nothing was loaded, we stop it because resources were found.
-                break;
         } catch (Exception ex) {
             if (LogSupport.isLoggable())
                 LogSupport.log("MimetypesFileTypeMap: can't load " + name, ex);
