@@ -1,4 +1,5 @@
 /*
+ * Copyright (c) 2026 Contributors to the Eclipse Foundation.
  * Copyright (c) 1997, 2025 Oracle and/or its affiliates. All rights reserved.
  *
  * This program and the accompanying materials are made available under the
@@ -13,6 +14,7 @@ package jakarta.activation;
 import jakarta.activation.spi.MailcapRegistryProvider;
 
 import java.io.File;
+import java.io.FileNotFoundException;
 import java.io.IOException;
 import java.io.InputStream;
 import java.net.URL;
@@ -302,6 +304,11 @@ public class MailcapCommandMap extends CommandMap {
 
         try {
             mtf = getImplementation().getByFileName(name);
+        } catch (FileNotFoundException e) {
+            if (LogSupport.isLoggable()) {
+                //if given file is not found there is no need to show full stack trace
+                LogSupport.log("MailcapRegistry: file - " + name + " - not found.");
+            }
         } catch (IOException e) {
             if (LogSupport.isLoggable()) {
                 LogSupport.log("MailcapRegistry: can't load from file - " + name, e);
