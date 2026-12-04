@@ -307,7 +307,7 @@ public class MailcapCommandMap extends CommandMap {
         } catch (FileNotFoundException e) {
             if (LogSupport.isLoggable()) {
                 //if given file is not found there is no need to show full stack trace
-                LogSupport.log("MailcapRegistry: file - " + name + " - not found.");
+                LogSupport.log("MailcapRegistry: file - " + name + " - " + e.getMessage() + ".");
             }
         } catch (IOException e) {
             if (LogSupport.isLoggable()) {
