@@ -1,7 +1,6 @@
 # Jakarta Activation
 
 [![Build Status](https://github.com/jakartaee/jaf-api/actions/workflows/maven.yml/badge.svg?branch=master)](https://github.com/jakartaee/jaf-api/actions/workflows/maven.yml?branch=master)
-[![Jakarta Staging (Snapshots)](https://img.shields.io/nexus/s/https/jakarta.oss.sonatype.org/jakarta.activation/jakarta.activation-api.svg)](https://jakarta.oss.sonatype.org/content/repositories/staging/jakarta/activation/jakarta.activation-api/)
 
 Jakarta Activation lets you take advantage of standard services to:
 determine the type of arbitrary piece of data; encapsulate access to
